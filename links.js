@@ -43,7 +43,7 @@ window.FF = {
       {
         title: "Rampage",
         format: "Blu-ray · Steelbook",
-        cover: "",
+        cover: "assets/covers/rampage.jpg",
         pitch: "The Rock vs. a giant albino gorilla, a flying wolf and a 70-foot crocodile tearing up Chicago. Pure popcorn chaos in steel.",
         url: "https://link.amazon/B00gmMliL",
       },

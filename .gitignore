@@ -1,2 +1,6 @@
 .claude/settings.local.json
 .claude/launch.json
+
+# private drafts + screenshots (never published)
+_drafts/
+preview.html

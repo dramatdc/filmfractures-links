@@ -41,6 +41,13 @@ window.FF = {
   shelf: {
     items: [
       {
+        title: "Rampage",
+        format: "Blu-ray · Steelbook",
+        cover: "",
+        pitch: "The Rock vs. a giant albino gorilla, a flying wolf and a 70-foot crocodile tearing up Chicago. Pure popcorn chaos in steel.",
+        url: "https://link.amazon/B00gmMliL",
+      },
+      {
         title: "Weapons",
         format: "4K Ultra HD + Digital",
         cover: "assets/covers/weapons.jpg",

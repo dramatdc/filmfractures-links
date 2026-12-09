@@ -48,6 +48,13 @@ window.FF = {
         url: "https://link.amazon/B00gmMliL",
       },
       {
+        title: "The Spine of Night",
+        format: "",
+        cover: "assets/covers/the-spine-of-night.jpg",
+        pitch: "Hand-rotoscoped dark fantasy with Richard E. Grant, Lucy Lawless and Patton Oswalt. Brutal, gorgeous and unlike any animated film on your shelf.",
+        url: "https://link.amazon/B03z08KMp",
+      },
+      {
         title: "Weapons",
         format: "4K Ultra HD + Digital",
         cover: "assets/covers/weapons.jpg",

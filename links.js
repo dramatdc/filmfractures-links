@@ -41,6 +41,13 @@ window.FF = {
   shelf: {
     items: [
       {
+        title: "Transformers: Age of Extinction",
+        format: "Blu-ray · Steelbook",
+        cover: "assets/covers/transformers-age-of-extinction.jpg",
+        pitch: "Optimus Prime with a sword, riding a Dinobot through peak Michael Bay explosions. That fiery Steelbook art is a shelf showpiece.",
+        url: "https://link.amazon/B0jcYqL8X",
+      },
+      {
         title: "The Spine of Night",
         format: "",
         cover: "assets/covers/the-spine-of-night.jpg",

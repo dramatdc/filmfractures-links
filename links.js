@@ -41,18 +41,25 @@ window.FF = {
   shelf: {
     items: [
       {
-        title: "Rampage",
-        format: "Blu-ray · Steelbook",
-        cover: "assets/covers/rampage.jpg",
-        pitch: "The Rock vs. a giant albino gorilla, a flying wolf and a 70-foot crocodile tearing up Chicago. Pure popcorn chaos in steel.",
-        url: "https://link.amazon/B00gmMliL",
-      },
-      {
         title: "The Spine of Night",
         format: "",
         cover: "assets/covers/the-spine-of-night.jpg",
         pitch: "Hand-rotoscoped dark fantasy with Richard E. Grant, Lucy Lawless and Patton Oswalt. Brutal, gorgeous and unlike any animated film on your shelf.",
         url: "https://link.amazon/B03z08KMp",
+      },
+      {
+        title: "The Addams Family",
+        format: "",
+        cover: "assets/covers/the-addams-family.jpg",
+        pitch: "Creepy, kooky and altogether ooky. Thing crawling across that blood-red cover makes this a perfect spooky-season pickup.",
+        url: "https://link.amazon/B05iHnfK6",
+      },
+      {
+        title: "Rampage",
+        format: "Blu-ray · Steelbook",
+        cover: "assets/covers/rampage.jpg",
+        pitch: "The Rock vs. a giant albino gorilla, a flying wolf and a 70-foot crocodile tearing up Chicago. Pure popcorn chaos in steel.",
+        url: "https://link.amazon/B00gmMliL",
       },
       {
         title: "Weapons",

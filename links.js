@@ -41,6 +41,13 @@ window.FF = {
   shelf: {
     items: [
       {
+        title: "A Quiet Place Part II",
+        format: "4K Ultra HD + Blu-ray + Digital",
+        cover: "assets/covers/a-quiet-place-part-ii.jpg",
+        pitch: "Emily Blunt and the family step out into a silent world, and that opening Day 1 flashback is pure tension. Crank the Atmos and don't make a sound.",
+        url: "https://link.amazon/B017peT1q",
+      },
+      {
         title: "Transformers: The Last Knight",
         format: "4K Ultra HD · Steelbook",
         cover: "assets/covers/transformers-the-last-knight.jpg",

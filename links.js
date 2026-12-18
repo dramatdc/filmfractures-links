@@ -41,6 +41,13 @@ window.FF = {
   shelf: {
     items: [
       {
+        title: "Geostorm",
+        format: "Blu-ray",
+        cover: "assets/covers/geostorm.jpg",
+        pitch: "Gerard Butler vs. a broken weather satellite network: tidal waves swallowing Dubai and flash-freezing deserts. Peak disaster-movie fun.",
+        url: "https://link.amazon/B04OMNnXn",
+      },
+      {
         title: "A Quiet Place Part II",
         format: "4K Ultra HD + Blu-ray + Digital",
         cover: "assets/covers/a-quiet-place-part-ii.jpg",

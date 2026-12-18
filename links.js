@@ -41,6 +41,13 @@ window.FF = {
   shelf: {
     items: [
       {
+        title: "Transformers: The Last Knight",
+        format: "4K Ultra HD · Steelbook",
+        cover: "assets/covers/transformers-the-last-knight.jpg",
+        pitch: "Knights of the Round Table, Optimus gone rogue and Michael Bay going full IMAX. That moody blue-and-red Steelbook pairs perfectly with Age of Extinction.",
+        url: "https://link.amazon/B0jiId8Dw",
+      },
+      {
         title: "Transformers: Age of Extinction",
         format: "Blu-ray · Steelbook",
         cover: "assets/covers/transformers-age-of-extinction.jpg",
